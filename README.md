@@ -966,6 +966,7 @@ Helm 再次成为最受欢迎的打包 Kubernetes 的方法，成为 64% 的用�
 - [zfssa-csi-driver](https://github.com/oracle/zfssa-csi-driver)---Kubernetes容器存储接口(CSI)插件用于Oracle ZFS存储设备。
 
 - [weblogic-toolkit-ui](https://github.com/oracle/weblogic-toolkit-ui)---WebLogic Kubernetes Toolkit (WKT) 是一组开源工具，可帮助您配置基于 WebLogic 的应用程序以在 Kubernetes 集群上的 Linux 容器中运行。
+- [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes dashboard with AI-powered operations, real-time observability, and CNCF project integrations across edge and cloud clusters.
 
 <br/>
 <br/>
